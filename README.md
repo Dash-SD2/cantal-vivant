@@ -50,4 +50,4 @@ SAE d'économie du BUT Science des Données, IUT Clermont Auvergne, site d'Auril
 
 ---
 
-👤 **Jean-Cédric Lallé** · Étudiant en BUT Science des Données · [LinkedIn](https://www.linkedin.com/in/[ton-identifiant])
+👤 **Jean-Cédric Lallé** · Étudiant en BUT Science des Données · [LinkedIn](https://www.linkedin.com/in/jeancedricclement)
